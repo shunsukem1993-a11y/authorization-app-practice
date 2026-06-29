@@ -64,3 +64,24 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+# authorization-app-practice
+
+## 概要
+COACHTECH 教材 Tutorial 10-3「認可機能 ハンズオン演習」で作成した成果物です。
+policyを使って認可機能を作成
+
+## 使用技術
+- PHP 8.x
+- Laravel 10.x
+- Policy / Gate（認可）
+- Laravel Fortify（認証）
+
+## 学んだこと
+- policyは認可(ユーザーが特定のアクションを実行する権限を持っているかをチェックする)を定義する
+- view内の@can--@endcanは権限をもつユーザーのみ表示されるようにする
+
+## 動作確認
+http://localhost にアクセスし、ユーザーAの投稿にのみ「編集」「削除」ボタンが表示されることを確認
+ユーザーBの投稿を直接編集（http://localhost/posts/3/editをURLに入力）し、403エラーが表示されることを確認
+ログアウトして userb@example.com / password でログインし、ユーザーBの投稿にのみボタンが表示されることを確認
